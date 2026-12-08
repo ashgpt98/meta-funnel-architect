@@ -1,0 +1,4 @@
+#,File name,Duration,Aspect ratio,Language,Format type,Hook (first 3 s),Key message,Primary stage,Secondary stage,TOFU score,MOFU score,BOFU score,Best moment,Age segment,Why this stage,Compliance / quality flags,Suggested fix
+1,V104.mp4,0:18,9:16,No VO (music),Texture ASMR,Dropper on cheek close-up,Pink texture glow,TOFU,,5,2,2,00:00-00:12,All,Works on mute; product visible by 0:02,None,Add captions for brand line
+2,V028.mp4,0:58,9:16,English,Talking-head explainer,"""What is PDRN?""",Ingredient education,MOFU,TOFU,3,5,2,00:04-00:40,25-34,Explains the ingredient and the routine,Implied medical claim at 0:31,Replace 'repairs' with 'supports'
+3,V109.mp4,0:13,9:16,Hindi,Product hero,Box opening,Grab yours,BOFU,,2,2,5,00:00-00:13,All,Packshot and CTA throughout,No price shown,Add ₹799 + Shop Now end-card
